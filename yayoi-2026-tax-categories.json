@@ -1,0 +1,26 @@
+{
+  "effectiveFrom": "2026-10-01",
+  "note": "Yayoi Accounting 27 official 記述形式 strings for 70% transitional invoice deduction",
+  "taxStrings": [
+    {
+      "label": "課税仕入 10%（適格）",
+      "yayoi": "課対仕入込10%適格"
+    },
+    {
+      "label": "課税仕入 10%（非適格・2026-10〜 70%経過措置）",
+      "yayoi": "課対仕入込10%区分70%"
+    },
+    {
+      "label": "課税仕入 8%軽減（非適格・2026-10〜 70%経過措置）",
+      "yayoi": "課対仕入込軽減8%区分70%"
+    },
+    {
+      "label": "課税仕入 10%（2026-09-30まで 80%経過措置）",
+      "yayoi": "課対仕入込10%区分80%"
+    },
+    {
+      "label": "対象外",
+      "yayoi": "対象外"
+    }
+  ]
+}
